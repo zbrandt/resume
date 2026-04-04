@@ -172,3 +172,11 @@ pyrightconfig.json
 
 # rendercv
 rendercv_output
+*.pdf
+
+# AI agent skill
+.agents/
+skills-lock.json
+
+# macOS
+.DS_Store
