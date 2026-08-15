@@ -2,6 +2,7 @@ cv:
   name: Zachary Brandt
   # location: Berkeley, CA
   email: zbrandt@berkeley.edu
+  website: https://zbrandt.github.io/
   social_networks:
     - network: LinkedIn
       username: zacharypbrandt
@@ -13,24 +14,34 @@ cv:
         area: Economics, Computer Science
         degree: B.A.
         start_date: 2023-08
-        end_date:  2027-06
+        end_date:  2028-05
         location: Berkeley, CA
         highlights:
           - 'GPA: 3.9/4.0'
           - "Awards: Dean's Honors List -- College of Letters & Science"
+          - 
     experience:
-      - company: Stanford, Deptartment of Economics
-        position: Research Assistant
-        location: Palo Alto, CA
-        start_date: 2024-02
-        end_date: 2024-08
+      - company: Technical University of Munich
+        position: Research Intern
+        location: Munich, Germany
+        start_date: 2026-06
+        end_date: present
         highlights:
-          - Conducted econometric analysis and reserach on cross-sector firm 
-            market power
-          - Led data wrangling, EDA, and visualization on national employment
-            datasets
-          - Contributed insights to burgeoning literature on industrial 
-            organization
+          - Conducted full-time research on privacy and robustness in federated 
+            machine learning with Prof. Rawad Bitar at the Institute for 
+            Communications Engineering
+          - Developed experimental methods of leveraging federated learning for 
+            low-rank adaptation (LoRA) of large, pre-trained language models
+      - company: Berkeley Economic Review
+        position: Peer Reviewer
+        location: Berkeley, CA
+        start_date: 2026-02
+        end_date: present
+        highlights:
+          - Review undergraduate economics research for clarity, rigor, and
+            quality for publication in our student journal
+          - Provide editorial feedback on structure, methodology, and
+            citation practices 
       - company: Blockchain at Berkeley
         position: Project Manager
         location: Berkeley, CA
@@ -43,6 +54,30 @@ cv:
             our clients
           - Built prize-winning applications and industry networking at global 
             hackathons
+      - company: Worksheets AI
+        position: Summer Intern
+        location: Palo Alto, CA
+        start_date: 2024-06
+        end_date: 2024-08
+        highlights:
+          - Built and deployed core frontend web app in SolidJS and implemented
+            backend APIs with Node.js
+          - Designed and integrated AI-powered worksheet generation tools and
+            markets for educators
+          - Worked closely with the founding team on scaling the platform in
+            the EdTech space
+      - company: Stanford, Department of Economics
+        position: Research Assistant
+        location: Palo Alto, CA
+        start_date: 2024-02
+        end_date: 2024-08
+        highlights:
+          - Conducted econometric analysis and research on cross-sector firm
+            market power
+          - Led data wrangling, EDA, and visualization on national employment
+            datasets
+          - Contributed insights to burgeoning literature on industrial 
+            organization
       - company: ΑΓΩ, Beta Chapter
         position: Vice President
         location: Berkeley, CA
@@ -52,16 +87,7 @@ cv:
           - Resurrected chapter from just two active members to 18 living in-house
           - Budgeted, managed over $70,000 in expenses, deposits, and savings 
             each semester
-      - company: Berkeley Economic Review
-        position: Peer Reviewer
-        location: Berkeley, CA
-        start_date: 2026-02
-        end_date: present
-        highlights:
-          - Review undergraduate economics research for clarity, rigor, and
-            quality
-          - Provide editorial feedback on structure, methodology, and
-            citation practices
+      
       - company: FRC 8, Paly Robotics
         position: Subteam Captain
         location: Palo Alto, CA
@@ -72,6 +98,30 @@ cv:
             creating match strategies
 
     projects:
+      - name: LLM Fine-Tuning
+        date: 2026-05
+        summary: Fine-tuned an instruction-tuned LLM for multiple-choice exam 
+          performance
+        highlights:
+          - Fine-tuned Qwen/Qwen2.5-0.5B-Instruct on MMLU-style multiple-choice 
+            tasks
+          - Built training, evaluation, and parsing pipelines for boxed answer 
+            outputs
+          # - Improved exam accuracy while preserving general knowledge performance
+      - name: Multimodal Deep Learning Architectures
+        date: 2026-04
+        summary: Implemented transformer and CNN models for DNA, image, and audio classification
+        highlights:
+          - Built BERT-style attention, positional encodings, and decoder-only transformer components from scratch
+          - Implemented CNN and ResNet-18 architectures in PyTorch for Mini-ImageNet
+          - Fine-tuned ConvNeXt on spectrograms and DNABERT on DNA sequences
+      - name: Autodiff and Optimizers
+        date: 2026-03
+        summary: Implemented an autodiff engine and optimizers in NumPy
+        highlights:
+          - Built a tensor comp. graph with reverse-mode autodiff for scalar and tensor ops
+          - Implemented SGD, momentum, and Adam with topological backpropagation
+          - Trained a neural net to predict wine quality
       - name: Machine Learning
         date: 2025-11
         summary: Neural networks in RISC-V assembly code to classify digits, 
@@ -83,7 +133,7 @@ cv:
             parallelization in C
       - name: Computer Architecture
         date: 2025-11
-        summary: Built a piplined CPU that supports RISC-V instructions
+        summary: Built a pipelined CPU that supports RISC-V instructions
         highlights:
           - Designed ALU, RegFile, and Immediates in Logisim for executing
             instructions
@@ -91,11 +141,20 @@ cv:
             data hazards
       - name: Reinforcement Learning
         date: 2025-10
-        summary: Implemented value iteration and Q-learning agents with robot 
+        summary: Implemented value iteration and Q-learning agents with robot
           controller
         highlights:
           - Created an MDP and feature extractor for testing agents in learning
-            environments 
+            environments
+      - name: Spam/Ham Classification
+        date: 2025-04
+        summary: Built a logistic regression spam filter with engineered text
+          features
+      - name: Cook County Housing Price Prediction
+        date: 2025-03
+        summary: Built a linear regression model to predict home sale prices
+          from CCAO housing data
+
     skills:
       - label: Programming
         details: C/C++, Linux, MATLAB, Python, Java, JavaScript, R, RISC-V, 
