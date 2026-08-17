@@ -17,9 +17,11 @@ cv:
         end_date:  2028-05
         location: Berkeley, CA
         highlights:
-          - 'GPA: 3.9/4.0'
+          - 'GPA: 3.93/4.0'
           - "Awards: Dean's Honors List -- College of Letters & Science"
-          - 
+          - 'Relevant Coursework: Machine Learning, Artificial Intelligence, 
+            Optimization Models, Efficient Algorithms, Probability & Random 
+            Processes, Graduate Macroeconomics, Econometrics'
     experience:
       - company: Technical University of Munich
         position: Research Intern
@@ -27,21 +29,17 @@ cv:
         start_date: 2026-06
         end_date: present
         highlights:
-          - Conducted full-time research on privacy and robustness in federated 
-            machine learning with Prof. Rawad Bitar at the Institute for 
-            Communications Engineering
-          - Developed experimental methods of leveraging federated learning for 
-            low-rank adaptation (LoRA) of large, pre-trained language models
+          - Investigated privacy and robustness in federated fine-tuning of
+            large pre-trained models via low-rank adaptation (LoRA)
+          - Built a benchmark harness to reproduce and compare federated 
+            fine-tuning methods
       - company: Berkeley Economic Review
         position: Peer Reviewer
         location: Berkeley, CA
         start_date: 2026-02
         end_date: present
         highlights:
-          - Review undergraduate economics research for clarity, rigor, and
-            quality for publication in our student journal
-          - Provide editorial feedback on structure, methodology, and
-            citation practices 
+          - Reviewed undergraduate economics research for publication in our student journal
       - company: Blockchain at Berkeley
         position: Project Manager
         location: Berkeley, CA
@@ -52,20 +50,14 @@ cv:
             others like FIFA
           - Oversaw project management, deliverables, and communication with 
             our clients
-          - Built prize-winning applications and industry networking at global 
-            hackathons
       - company: Worksheets AI
         position: Summer Intern
         location: Palo Alto, CA
         start_date: 2024-06
         end_date: 2024-08
         highlights:
-          - Built and deployed core frontend web app in SolidJS and implemented
+          - Deployed core frontend web app in SolidJS and implemented
             backend APIs with Node.js
-          - Designed and integrated AI-powered worksheet generation tools and
-            markets for educators
-          - Worked closely with the founding team on scaling the platform in
-            the EdTech space
       - company: Stanford, Department of Economics
         position: Research Assistant
         location: Palo Alto, CA
@@ -76,8 +68,6 @@ cv:
             market power
           - Led data wrangling, EDA, and visualization on national employment
             datasets
-          - Contributed insights to burgeoning literature on industrial 
-            organization
       - company: ΑΓΩ, Beta Chapter
         position: Vice President
         location: Berkeley, CA
@@ -107,7 +97,6 @@ cv:
             tasks
           - Built training, evaluation, and parsing pipelines for boxed answer 
             outputs
-          # - Improved exam accuracy while preserving general knowledge performance
       - name: Multimodal Deep Learning Architectures
         date: 2026-04
         summary: Implemented transformer and CNN models for DNA, image, and audio classification
@@ -121,7 +110,6 @@ cv:
         highlights:
           - Built a tensor comp. graph with reverse-mode autodiff for scalar and tensor ops
           - Implemented SGD, momentum, and Adam with topological backpropagation
-          - Trained a neural net to predict wine quality
       - name: Machine Learning
         date: 2025-11
         summary: Neural networks in RISC-V assembly code to classify digits, 
@@ -131,29 +119,29 @@ cv:
             in assembly 
           - Optimized convolutional networks via SIMD and multi-threaded 
             parallelization in C
-      - name: Computer Architecture
-        date: 2025-11
-        summary: Built a pipelined CPU that supports RISC-V instructions
-        highlights:
-          - Designed ALU, RegFile, and Immediates in Logisim for executing
-            instructions
-          - Pipelined datapath into multiple stages while handling control and
-            data hazards
-      - name: Reinforcement Learning
-        date: 2025-10
-        summary: Implemented value iteration and Q-learning agents with robot
-          controller
-        highlights:
-          - Created an MDP and feature extractor for testing agents in learning
-            environments
-      - name: Spam/Ham Classification
-        date: 2025-04
-        summary: Built a logistic regression spam filter with engineered text
-          features
-      - name: Cook County Housing Price Prediction
-        date: 2025-03
-        summary: Built a linear regression model to predict home sale prices
-          from CCAO housing data
+      # - name: Computer Architecture
+      #   date: 2025-11
+      #   summary: Built a pipelined CPU that supports RISC-V instructions
+      #   highlights:
+      #     - Designed ALU, RegFile, and Immediates in Logisim for executing
+      #       instructions
+      #     - Pipelined datapath into multiple stages while handling control and
+      #       data hazards
+      # - name: Reinforcement Learning
+      #   date: 2025-10
+      #   summary: Implemented value iteration and Q-learning agents with robot
+      #     controller
+      #   highlights:
+      #     - Created an MDP and feature extractor for testing agents in learning
+      #       environments
+      # - name: Spam/Ham Classification
+      #   date: 2025-04
+      #   summary: Built a logistic regression spam filter with engineered text
+      #     features
+      # - name: Cook County Housing Price Prediction
+      #   date: 2025-03
+      #   summary: Built a linear regression model to predict home sale prices
+      #     from CCAO housing data
 
     skills:
       - label: Programming
