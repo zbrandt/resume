@@ -5,7 +5,7 @@ cv:
   website: https://zbrandt.github.io/
   social_networks:
     - network: LinkedIn
-      username: zacharypbrandt
+      username: zachpbrandt
     - network: GitHub
       username: zbrandt
   sections:
@@ -18,8 +18,9 @@ cv:
         location: Berkeley, CA
         highlights:
           - 'GPA: 3.93/4.0'
-          - "Awards: Dean's Honors List -- College of Letters & Science"
-          - 'Relevant Coursework: Machine Learning, Artificial Intelligence, 
+          - "Activities: Alpha Gamma Omega (Vice President), Berkeley Economic Review"
+          - "Awards: Dean's Honors List -- College of Computing, Data Science, & Society"
+          - 'Coursework: Machine Learning, Artificial Intelligence, 
             Optimization Models, Efficient Algorithms, Probability & Random 
             Processes, Graduate Macroeconomics, Econometrics'
     experience:
@@ -27,27 +28,20 @@ cv:
         position: Research Intern
         location: Munich, Germany
         start_date: 2026-06
-        end_date: present
+        end_date: 2026-08
         highlights:
-          - Investigated privacy and robustness in federated fine-tuning of
-            large pre-trained models via low-rank adaptation (LoRA)
-          - Built a benchmark harness to reproduce and compare federated 
-            fine-tuning methods
-      - company: Berkeley Economic Review
-        position: Peer Reviewer
-        location: Berkeley, CA
-        start_date: 2026-02
-        end_date: present
-        highlights:
-          - Reviewed undergraduate economics research for publication in our student journal
+          - Investigated privacy and robustness in federated LoRA fine-tuning of
+            pre-trained models
+          - Built a benchmark harness to reproduce federated fine-tuning methods
+            under differential privacy
       - company: Blockchain at Berkeley
         position: Project Manager
         location: Berkeley, CA
         start_date: 2023-09
         end_date: 2025-12
         highlights:
-          - Led teams in developing solutions for blockchain-native firms and 
-            others like FIFA
+          - Led teams in developing a JavaScript smart contract VM and a ticket 
+            marketplace for FIFA
           - Oversaw project management, deliverables, and communication with 
             our clients
       - company: Worksheets AI
@@ -58,9 +52,9 @@ cv:
         highlights:
           - Deployed core frontend web app in SolidJS and implemented
             backend APIs with Node.js
-      - company: Stanford, Department of Economics
+      - company: Berkeley Economics
         position: Research Assistant
-        location: Palo Alto, CA
+        location: Berkeley, CA
         start_date: 2024-02
         end_date: 2024-08
         highlights:
@@ -68,52 +62,47 @@ cv:
             market power
           - Led data wrangling, EDA, and visualization on national employment
             datasets
-      - company: ΑΓΩ, Beta Chapter
-        position: Vice President
-        location: Berkeley, CA
-        start_date: 2024-08
-        end_date: present
-        highlights:
-          - Resurrected chapter from just two active members to 18 living in-house
-          - Budgeted, managed over $70,000 in expenses, deposits, and savings 
-            each semester
-      
-      - company: FRC 8, Paly Robotics
-        position: Subteam Captain
-        location: Palo Alto, CA
-        start_date: 2019-09
-        end_date: 2023-06
-        highlights:
-          - Created mobile & web apps to collect competition data for 
-            creating match strategies
+      # - company: ΑΓΩ, Beta Chapter
+      #   position: Vice President
+      #   location: Berkeley, CA
+      #   start_date: 2024-08
+      #   end_date: present
+      #   highlights:
+      #     - Resurrected chapter from just two active members to 18 living in-house
+      #     - Budgeted, managed over $70,000 in expenses, deposits, and savings 
+      #       each semester
+      # - company: FRC 8, Paly Robotics
+      #   position: Subteam Captain
+      #   location: Palo Alto, CA
+      #   start_date: 2019-09
+      #   end_date: 2023-06
+      #   highlights:
+      #     - Created mobile & web apps to collect competition data for 
+      #       creating match strategies
 
     projects:
-      - name: LLM Fine-Tuning
-        date: 2026-05
-        summary: Fine-tuned an instruction-tuned LLM for multiple-choice exam 
-          performance
-        highlights:
-          - Fine-tuned Qwen/Qwen2.5-0.5B-Instruct on MMLU-style multiple-choice 
-            tasks
-          - Built training, evaluation, and parsing pipelines for boxed answer 
-            outputs
+      # - name: LLM Fine-Tuning
+      #   date: 2026-05
+      #   summary: Fine-tuned an instruction-tuned LLM for multiple-choice exam 
+      #     performance
+      #   highlights:
+      #     - Fine-tuned Qwen/Qwen2.5-0.5B-Instruct on MMLU-style multiple-choice 
+      #       tasks
+      #     - Built training, evaluation, and parsing pipelines for boxed answer 
+      #       outputs
       - name: Multimodal Deep Learning Architectures
         date: 2026-04
-        summary: Implemented transformer and CNN models for DNA, image, and audio classification
         highlights:
-          - Built BERT-style attention, positional encodings, and decoder-only transformer components from scratch
+          - Built BERT-style attention, positional encodings, and decoder-only transformer for audio classification
           - Implemented CNN and ResNet-18 architectures in PyTorch for Mini-ImageNet
           - Fine-tuned ConvNeXt on spectrograms and DNABERT on DNA sequences
-      - name: Autodiff and Optimizers
+      - name: NumPy Autodiff Engine and Optimizers
         date: 2026-03
-        summary: Implemented an autodiff engine and optimizers in NumPy
         highlights:
           - Built a tensor comp. graph with reverse-mode autodiff for scalar and tensor ops
           - Implemented SGD, momentum, and Adam with topological backpropagation
-      - name: Machine Learning
+      - name: Neural networks in RISC-V assembly for Digit Classification
         date: 2025-11
-        summary: Neural networks in RISC-V assembly code to classify digits, 
-          language
         highlights:
           - Implemented non-linear activation functions and matrix multiplication
             in assembly 
