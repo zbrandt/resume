@@ -29,7 +29,7 @@ design:
       section_titles: New Computer Modern
     font_size:
       body: 10pt
-      name: 20pt
+      name: 24pt
       headline: 10pt
       connections: 10pt
       section_titles: 1.4em
