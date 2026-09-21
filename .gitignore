@@ -172,7 +172,7 @@ pyrightconfig.json
 
 # rendercv
 rendercv_output
-*.pdf
+# *.pdf
 
 # AI agent skill
 .agents/
