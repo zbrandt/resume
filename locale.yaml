@@ -5,17 +5,17 @@ locale:
   months: months
   year: year
   years: years
-  present: present
+  present: Present
   month_abbreviations:
     - Jan
     - Feb
     - Mar
     - Apr
     - May
-    - June
-    - July
+    - Jun
+    - Jul
     - Aug
-    - Sept
+    - Sep
     - Oct
     - Nov
     - Dec
