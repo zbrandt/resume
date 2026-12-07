@@ -105,20 +105,19 @@ design:
         HIGHLIGHTS
       degree_column: '**DEGREE**'
       date_and_location_column: |-
-        *LOCATION*
-        *DATE*
+        LOCATION
+        DATE
     normal_entry:
       main_column: |-
         **NAME**
         SUMMARY
         HIGHLIGHTS
       date_and_location_column: |-
-        *LOCATION*
-        *DATE*
+        LOCATION
+        DATE
     experience_entry:
       main_column: |-
-        **COMPANY**
-        POSITION
+        **COMPANY**, POSITION
         SUMMARY
         HIGHLIGHTS
       date_and_location_column: |-
